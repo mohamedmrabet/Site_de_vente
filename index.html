@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Site de Vente</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="index.js"></script>
+  </head>
+  <body>
+    <div id="container">
+      <form>
+        <label for="user">Nom de l'utilisateur:</label>
+        <input
+          type="text"
+          id="username"
+          placeholder="Entrez votre nom"
+          name="username"
+          required
+        />
+
+        <label for="password">Mot de passe:</label>
+        <input
+          type="password"
+          id="password"
+          placeholder="entrez votre mot de passe"
+          name="password"
+          required
+        />
+
+        <button type="submit" onclick="verify()">Se Connecter</button>
+        <div class="titre">
+          <h3 id="h3">Pas encore inscrit ?</h3>
+          <h2 id="h2">Créer un compte</h2>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>
