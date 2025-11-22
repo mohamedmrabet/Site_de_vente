@@ -96,23 +96,32 @@ label {
   color: #555;
 }
 
-input[type="text"],
-input[type="email"],
-input[type="password"],
-input[type="tel"] { 
+#nom1,
+#prenom1,
+#email1,
+#confirm_email1,
+#password1,
+#adresse1,
+#ville1,
+#telephone1 {
   padding: 12px;
   margin-bottom: 15px;
   border: 2px solid #ddd;
   border-radius: 5px;
   font-size: 16px;
   transition: border-color 0.3s;
-  max-width: 50%;
+  width: 30%;
+  max-width: 40%;
 }
 
-input[type="text"]:focus,
-input[type="email"]:focus,
-input[type="password"]:focus,
-input[type="tel"]:focus {
+#nom1:focus,
+#prenom1:focus,
+#email1:focus,
+#confirm_email1:focus,
+#password1:focus,
+#adresse1:focus,
+#ville1:focus,
+#telephone1:focus {
   border-color: black;
   outline: none;
 }

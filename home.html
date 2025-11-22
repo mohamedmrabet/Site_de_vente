@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Site de Vente</title>
     <link rel="stylesheet" href="style.css" />
+    <script src="index.js"></script>
   </head>
   <body>
     <div class="container1">
@@ -14,7 +15,7 @@
         <label for="nom">Nom:</label>
         <input
           type="text"
-          id="nom"
+          id="nom1"
           placeholder="Entrez votre nom"
           name="nom"
           required
@@ -23,7 +24,7 @@
         <label for="prenom">Prénom:</label>
         <input
           type="text"
-          id="prenom"
+          id="prenom1"
           placeholder="Entrez votre prénom"
           name="prenom"
           required
@@ -44,7 +45,7 @@
         <label for="email">Email:</label>
         <input
           type="email"
-          id="email"
+          id="email1"
           placeholder="Entrez votre email"
           name="email"
           required
@@ -53,7 +54,7 @@
         <label for="confirm-email">Confirmer Email:</label>
         <input
           type="email"
-          id="confirm-email"
+          id="confirm_email1"
           placeholder="Confirmez votre email"
           name="confirm-email"
           required
@@ -62,7 +63,7 @@
         <label for="password">Mot de passe:</label>
         <input
           type="password"
-          id="password"
+          id="password1"
           placeholder="Entrez votre mot de passe"
           name="password"
           required
@@ -71,7 +72,7 @@
         <label for="adresse">Adresse:</label>
         <input
           type="text"
-          id="adresse"
+          id="adresse1"
           placeholder="Entrez votre adresse"
           name="adresse"
           required
@@ -80,7 +81,7 @@
         <label for="ville">Ville:</label>
         <input
           type="text"
-          id="ville"
+          id="ville1"
           placeholder="Entrez votre ville"
           name="ville"
           required
@@ -89,7 +90,7 @@
         <label for="telephone">Téléphone:</label>
         <input
           type="tel"
-          id="telephone"
+          id="telephone1"
           placeholder="Entrez votre téléphone"
           name="telephone"
           required
@@ -98,30 +99,37 @@
           <img style="display: flex" src="./pc.png" />
         </div>
         <div class="footer">
-      <div class="newsletter-section">
-    <h2>NewsLetter</h2>
-    <p>inscrivez-vous a la newsletter et decouvrez en avant premiere nos nouveaux service, nos evenement et tous nos conseils pour une conduite en toute securite</p>
-    
-    <div class="checkbox-group">
-        <label>
-            <input type="radio" name="newsletter" value="oui" required />
-            Oui, je m'inscris
-        </label>
-        <label>
-            <input type="radio" name="newsletter" value="non" required />
-            Non, Merci
-        </label>
-        <p>* Champ Obligatoire</p>
-        <div class="button2">
-            <button type="button">Valider</button>
-            <button type="button">Annuler</button>
+          <div class="newsletter-section">
+            <h2>NewsLetter</h2>
+            <p>
+              inscrivez-vous a la newsletter et decouvrez en avant premiere nos
+              nouveaux service, nos evenement et tous nos conseils pour une
+              conduite en toute securite
+            </p>
+
+            <div class="checkbox-group">
+              <label>
+                <input type="radio" name="newsletter" value="oui" required />
+                Oui, je m'inscris
+              </label>
+              <label>
+                <input type="radio" name="newsletter" value="non" required />
+                Non, Merci
+              </label>
+              <p>* Champ Obligatoire</p>
+              <div class="button2">
+                <button type="button" onclick="validation()">Valider</button>
+                <button type="button" onclick="annuler()">Annuler</button>
+              </div>
+              <p>
+                Si vous souhaitez exercer ce droit et obtenir communication des
+                informations vous concernant, veuillez vous adresser à :
+              </p>
+              <a href="mailto:Mohamed@gmail.com">Mohamed@gmail.com</a>
+            </div>
+          </div>
         </div>
-        <p>Si vous souhaitez exercer ce droit et obtenir communication des informations vous concernant, veuillez vous adresser à :</p>
-        <a href="mailto:Mohamed@gmail.com">Mohamed@gmail.com</a>
-    </div>
-</div>
       </form>
     </div>
-</body>
-
+  </body>
 </html>
